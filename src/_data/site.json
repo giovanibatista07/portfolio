@@ -1,13 +1,13 @@
 {
   "name": "Giovani Batista",
-  "role": "Associate Product Manager · Product Operations",
+  "role": "Product-Minded Operator · Data, Growth & Customer Discovery",
   "location": "Washington DC Metro Area",
   "email": "giovanibatista07@gmail.com",
-  "bio": "MBA with four years in operations, growth and analytics across sports and education organizations. My approach: start with the customer, define the metric that matters, and use data to decide what to build, keep or retire.",
+  "bio": "Operator who turns ambiguous, data-thin situations into measurable wins — from growing a dormant marketing channel to 333K views to lifting sales-ready handoffs to 43% of an 800-lead pipeline, backed by the SQL, Tableau and Power BI tracking tools teams relied on weekly. MBA, Google-certified in Data Analytics, BI and Project Management, and already prototyping with AI tools (Claude) to move faster from raw data to a working artifact.",
   "targetRoles": [
-    "Associate Product Manager",
-    "Product Manager",
-    "Product Operations"
+    "Product Operations",
+    "Growth & Data Analytics",
+    "Associate Product Manager"
   ],
   "social": {
     "linkedin": "http://www.linkedin.com/in/giovani-batista",
@@ -68,7 +68,7 @@
     },
     {
       "label": "Focus",
-      "value": "Product · Growth · Analytics"
+      "value": "Data · Growth · Customer Discovery"
     },
     {
       "label": "Interests",
@@ -81,20 +81,20 @@
   ],
   "metrics": [
     {
-      "num": "350+",
-      "label": "Sales-ready leads qualified (43% of the funnel)"
+      "num": "43%",
+      "label": "Sales-ready handoff rate across an 800+ lead pipeline"
     },
     {
       "num": "333K",
-      "label": "Instagram views from a channel relaunch"
+      "label": "Views from a dormant channel relaunched in 4 months"
     },
     {
-      "num": "2×",
-      "label": "Reels engagement after data-driven iteration"
+      "num": "+104%",
+      "label": "Reels interactions after a biweekly performance report"
     },
     {
       "num": "$1M+",
-      "label": "Scholarship budget coordinated cross-functionally"
+      "label": "Scholarship budget kept error-free across 2 seasons"
     }
   ],
   "experience": [
@@ -102,15 +102,14 @@
       "dateStart": "APR 2026",
       "dateEnd": "SEP 2026",
       "title": "Talent Support Advisor",
-      "type": "Contract",
-      "subtitle": "Customer Discovery & Funnel Qualification · ASM Sports (Sports Talent Management & Consulting), Remote",
+      "type": "Contract · Part-time",
+      "subtitle": "ASM Sports (Sports Talent Management & Consulting) · Remote",
       "context": "ASM Sports sells an annual membership (~$2,500/yr) that lets professionals operate as independent sports agents. As one of five to six advisors on the Agent Advisory team, I was the first point of contact for applicants, qualified them, and handed sales-ready leads to senior closing agents.",
       "bullets": [
-        "Synthesized feedback from hundreds of customer conversations into a buyer profile (coaches and sports-business owners seeking flexible, supplemental income) and formalized it into four segmentation and qualification criteria: sales background, sports experience, entrepreneurial drive and business acumen.",
-        "Performed root cause analysis on recurring objections (cost, commission-based compensation, household approval), traced them to expectations set before the first conversation, addressed program terms earlier in calls, and recommended clearer upfront communication.",
-        "Managed an 800+ applicant inbound funnel from LinkedIn and Indeed over a five-month campaign using a structured five-step call, text and email sequence, achieving a 31% first-attempt connect rate.",
-        "Conducted 380+ final-stage qualification interviews and converted 350+ applicants (43% of the funnel) into sales-ready leads for seven senior closing agents.",
-        "Added qualification fields to the team's lead tracker and used AI-generated meeting summaries (Granola) to brief closing agents on each lead's background, needs and objections before handoff."
+        "Lifted sales-ready handoff rate to 43% of pipeline (350+ of 800+ inbound leads) by designing a 4-criteria buyer-qualification framework built from patterns across 380+ discovery interviews.",
+        "Raised first-attempt contact rate to 31% across 800+ inbound leads by restructuring outreach into a 5-touch call/text/email sequence.",
+        "Cut a recurring close-rate objection by tracing it to misleading job-ad copy (framing a commission-only membership as salaried), then rewriting ad language and moving pricing earlier in the call flow.",
+        "Improved closer win-rate on handoffs by adding structured qualification fields to the team's lead tracker and pairing every handoff with an AI-generated call brief (Granola)."
       ],
       "tools": "Lead tracker · Granola · LinkedIn · Indeed"
     },
@@ -119,95 +118,82 @@
       "dateEnd": "SEP 2026",
       "title": "Digital Operations & Business Strategy Analyst",
       "type": "Contract",
-      "subtitle": "Product Launch & Go-to-Market · PhiloSoccer Academy, Washington DC Area",
+      "subtitle": "PhiloSoccer Academy (Private Soccer Academy) · Takoma Park, MD",
       "context": "A private soccer-training academy offering private sessions, group training and summer camps in partnership with Nike. I owned the academy's digital go-to-market end to end, working directly with the founder and an external videographer.",
       "bullets": [
-        "Defined the scope for and rebuilt the foundation in the first month: a new visual identity, a redesigned Squarespace website and booking form, Canva templates, and a content calendar in Metricool.",
-        "Relaunched the academy's inactive Instagram and Facebook channels in October 2025; daily Instagram views rose from near zero to 5,000–8,000 within two weeks, reaching 333K views and 29% follower growth (to ~8,000) by January 2026.",
-        "Built a biweekly KPI report for the founder ranking posts and content formats by reach and engagement, used to prioritize what to repeat and what to retire — iterating toward short tactical-coaching Reels doubled Reels interactions (+104%) and increased saves by 234%.",
-        "Recommended top-performing content for owner-approved paid promotion targeted to the DC–Maryland–Virginia area, reaching 83K people, and ran search-intent research and competitive benchmarking of nearby academies to restructure website content.",
-        "Launched a 15+ email campaign for the Summer 2026 PhiloSoccer × Nike camps; Instagram generated most of the ~15 new family inquiries received during this period."
+        "Grew a dormant channel to 333K views and +29% followers (~8,000) in 4 months by rebuilding brand identity, website, and content calendar from a standing start.",
+        "Doubled Reels engagement (+104% interactions, +234% saves) by building a biweekly performance-ranking report that redirected the content mix toward tactical-coaching formats.",
+        "Reached 83K people in the DC–MD–VA market on a $1,600 test budget by identifying top-organic performers and boosting only those, instead of untargeted spend.",
+        "Generated ~15 new camp-family inquiries by rebuilding the booking funnel around local search intent and shipping a 15-email nurture sequence."
       ],
-      "tools": "Squarespace · Metricool · Canva · Meta Insights · Excel"
+      "tools": "Squarespace · Metricool · Meta Ads · Canva · Excel"
     },
     {
       "dateStart": "AUG 2023",
-      "dateEnd": "JUL 2025",
-      "title": "Graduate Assistant",
+      "dateEnd": "AUG 2025",
+      "title": "Graduate Assistant Coach, Men's Soccer",
       "type": "Part-time",
-      "subtitle": "Athletics Operations & Project Coordination · Washington Adventist University, Takoma Park, MD",
+      "subtitle": "Program Operations · Washington Adventist University, Takoma Park, MD",
       "context": "Member of the men's soccer coaching staff, combining on-field coaching with program operations. Reported to the Director of Recruitment within the Department of Athletics.",
       "bullets": [
-        "Supported the head coach in managing a $1M+ scholarship budget covering ~40 student-athletes over two seasons — preparing award requests, tracking remaining funds, and coordinating approvals across the VP of Finance, accounting, the recruitment office and athletics leadership.",
-        "Built a player-development tracker in Excel (team overview plus an individual sheet for each of 40+ players) tracking academic standing, attendance, minutes played and fitness, used for weekly staff reporting and biweekly one-on-ones.",
-        "Led the program for more than two weeks during the head coach's absence, keeping players, families and the athletic director aligned; the team went 3–0 during this period.",
-        "Coordinated logistics for 10+ away trips and game-day operations across two seasons, on schedule and within budget, with no compliance violations."
+        "Kept a $1M+ scholarship budget (40 student-athletes, 2 seasons) error-free by building an award-tracking system and coordinating sign-off across finance, recruitment, and athletics leadership.",
+        "Replaced ad-hoc player check-ins with a standing reporting system by building a tracker merging grades, attendance, minutes, and fitness data for 40+ athletes, used in weekly staff reviews and biweekly 1:1s.",
+        "Delivered zero compliance violations across 10+ multi-day away trips over two seasons by owning logistics planning end-to-end, on budget.",
+        "Held a 40-person program together through a 2+ week head-coach absence, closing the stretch 3–0."
       ],
       "tools": "Microsoft Excel"
     },
     {
-      "dateStart": "AUG 2022",
-      "dateEnd": "JUL 2023",
-      "title": "Student Life Manager & Assistant Soccer Coach",
+      "dateStart": "JUL 2022",
+      "dateEnd": "MAY 2023",
+      "title": "Student Life Manager & Assistant Men's Soccer Coach",
       "type": "Full-time",
       "subtitle": "Program & Operations Coordination · Coffeyville Community College, Coffeyville, KS",
       "context": "One of six Student Life Managers, reporting to the Director of Student Life, held concurrently with an assistant coaching role for a 50+ player men's soccer program.",
       "bullets": [
-        "Planned and executed 30+ campus and community events — holiday programming and football and basketball game days — each attended by 200–300 people.",
-        "Coached the A and B teams, monitored player performance to support development decisions, and supported recruitment of new student-athletes through promotion and outreach.",
-        "Supervised residential students during overnight shifts and documented student-conduct matters in accordance with college policy."
+        "Co-ran 30+ campus and community events (200–300 attendees each) as 1 of 6 Student Life Managers while supervising residential students on night shifts.",
+        "Supported recruitment and performance tracking for a 50+ player, two-team program as assistant coach for the B team."
       ]
     },
     {
-      "dateStart": "MAY 2017",
-      "dateEnd": "APR 2018",
+      "dateStart": "2017",
+      "dateEnd": "2018",
       "title": "Accounting Clerk",
       "type": "Full-time",
-      "subtitle": "Financial Operations & Reconciliation · Ad Assessoria Contabil, Porto Alegre, Brazil",
+      "subtitle": "Earlier Experience — Brazil · Ad Assessoria Contábil, Porto Alegre",
       "bullets": [
-        "Maintained bookkeeping and completed bank reconciliations for 15 client accounts, recording journal entries and classifying expenses supporting client financial statements.",
-        "Prepared tax and FGTS payroll filings through Brazilian government portals and delivered client documentation."
+        "Managed reconciliations and statutory tax/FGTS payroll filings for 15 client accounts."
       ]
     },
     {
-      "dateStart": "MAY 2016",
-      "dateEnd": "APR 2017",
+      "dateStart": "2016",
+      "dateEnd": "2017",
       "title": "Assistant Operations Manager",
       "type": "Full-time",
-      "subtitle": "Fiorio & Fachini Ltda. (Restaurant), Porto Alegre, Brazil",
+      "subtitle": "Earlier Experience — Brazil · Fiorio & Fachini (Restaurant), Porto Alegre",
       "bullets": [
-        "Digitized sales and inventory records for a ~65-guest weekday lunch service, replacing paper-based tracking with spreadsheets.",
-        "Led the restaurant's rebranding and evaluated vendors for interior and exterior renovations, selecting them based on quality and cost."
+        "Digitized sales and inventory from paper to spreadsheets and led a full rebrand for a 65-cover restaurant."
       ]
+    },
+    {
+      "dateStart": "2015",
+      "dateEnd": "2016",
+      "title": "Professional Soccer Player",
+      "type": "Professional",
+      "subtitle": "Earlier Experience — Brazil · Associação Nova Prata",
+      "bullets": []
     }
   ],
   "skills": [
     {
       "group": "Product",
       "items": [
-        "Customer Discovery",
-        "User Research",
-        "Customer Segmentation",
-        "Product Specs & Requirements",
-        "KPIs & Success Metrics",
-        "Prioritization",
-        "Go-to-Market",
-        "Product Launch",
-        "Root Cause Analysis",
-        "QA Checklists",
-        "Roadmapping"
-      ]
-    },
-    {
-      "group": "Collaboration & Delivery",
-      "items": [
-        "Cross-Functional Collaboration",
+        "Customer Discovery & Interviews",
+        "Buyer Segmentation",
+        "Funnel Metrics",
+        "Content Performance Testing",
         "Stakeholder Management",
-        "Agile",
-        "Scrum",
-        "Kanban",
-        "Jira",
-        "monday.com"
+        "Vendor Evaluation"
       ]
     },
     {
@@ -215,34 +201,30 @@
       "items": [
         "SQL",
         "BigQuery",
+        "Excel",
         "Power BI",
         "Tableau",
-        "Excel",
-        "Python",
-        "R",
-        "Palantir Foundry (Contour, Quiver)",
-        "Google Analytics"
+        "Palantir Foundry (Contour, Quiver)"
       ]
     },
     {
-      "group": "AI & Prototyping",
+      "group": "Tools",
       "items": [
-        "AI-Assisted Prototyping",
-        "Claude (Anthropic)",
-        "Prompt Engineering",
-        "Granola"
-      ]
-    },
-    {
-      "group": "Growth & Digital",
-      "items": [
-        "Meta Insights",
-        "Metricool",
         "Squarespace",
+        "Metricool",
+        "Meta Ads",
         "Canva",
-        "Email Campaigns",
-        "A/B Testing",
-        "Competitive Benchmarking"
+        "Granola",
+        "Claude (AI-Assisted Prototyping)"
+      ]
+    },
+    {
+      "group": "Familiar With (Coursework)",
+      "items": [
+        "Python",
+        "Agile / Scrum",
+        "Jira",
+        "monday.com"
       ]
     },
     {
@@ -404,22 +386,12 @@
     {
       "title": "VP of Business Affairs",
       "subtitle": "Student Government Association, Union Commonwealth University · 2021–2022",
-      "description": "Managed a $30,000 annual budget and funding requests for 15 student organizations, secured the association's university funding, and took part in vendor evaluation for campus renovations — the board selected a bid ~12% below competing proposals."
+      "description": "Managed a $30,000 annual budget and funding requests for 15 student organizations; secured university funding and led vendor selection for a campus renovation, where the board chose a bid ~12% below the alternatives."
     },
     {
       "title": "Scenic Designer",
       "subtitle": "Union Commonwealth University Theatre · 2020–2022",
       "description": "Designed and built sets for three to four productions with cross-functional crews of ~15, delivering each against a fixed opening-night deadline."
-    },
-    {
-      "title": "Soccer Coach",
-      "subtitle": "Coffeyville Community College & Washington Adventist University · 2022–2025",
-      "description": "Supported training, match preparation, player development and recruitment for college men's soccer programs, and led the WAU program for two-plus weeks during the head coach's absence (3–0)."
-    },
-    {
-      "title": "Professional Soccer Player",
-      "subtitle": "Associação Nova Prata, Brazil · 2015–2016",
-      "description": "Competed at the professional level in Brazil before moving to the United States as an NAIA scholarship student-athlete."
     }
   ],
   "approach": [

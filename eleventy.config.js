@@ -16,7 +16,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/styles/main.css");
 
   // Static assets
-  eleventyConfig.addPassthroughCopy("src/resume.pdf");
+  eleventyConfig.addPassthroughCopy("src/resume.docx");
   eleventyConfig.addPassthroughCopy("src/images");
 
   // Rebuild when the Tailwind source changes (css itself is rebuilt by watch:css)

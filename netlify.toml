@@ -9,3 +9,9 @@
   for = "/styles/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# The résumé is now published as a Word document; keep the old link working.
+[[redirects]]
+  from = "/resume.pdf"
+  to = "/resume.docx"
+  status = 301
